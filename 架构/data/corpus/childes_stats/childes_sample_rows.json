@@ -1,0 +1,538 @@
+{
+  "Tong_low_age": [
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "26",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "白色的 .",
+      "clean_text": "白色的",
+      "zh_char_len": "3"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "33",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "红色的 [?] .",
+      "clean_text": "红色的",
+      "zh_char_len": "3"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "89",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "白色 的 . \u001555564_56204\u0015",
+      "clean_text": "白色 的",
+      "zh_char_len": "3"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "97",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "ong2色 [: 红色] [*] . \u001573576_73797\u0015",
+      "clean_text": "ong2色",
+      "zh_char_len": "1"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "104",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "蓝 . \u001574138_74179\u0015",
+      "clean_text": "蓝",
+      "zh_char_len": "1"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "343",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "汽车 . \u0015204926_208348\u0015",
+      "clean_text": "汽车",
+      "zh_char_len": "2"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "351",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "还 有 汽车 . \u0015215125_217119\u0015",
+      "clean_text": "还 有 汽车",
+      "zh_char_len": "4"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "366",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "笔 .",
+      "clean_text": "笔",
+      "zh_char_len": "1"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "381",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "录音笔 .",
+      "clean_text": "录音笔",
+      "zh_char_len": "3"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "431",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "对不起 [?] . \u0015270399_275899\u0015",
+      "clean_text": "对不起",
+      "zh_char_len": "3"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "464",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "&~za1 呀 . \u0015343477_343977\u0015",
+      "clean_text": "呀",
+      "zh_char_len": "1"
+    },
+    {
+      "corpus": "Tong",
+      "file": "Tong\\010718.cha",
+      "line": "510",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "1;07.18",
+      "raw_text": "我 还 要 汽车 . \u0015386993_388153\u0015",
+      "clean_text": "我 还 要 汽车",
+      "zh_char_len": "5"
+    }
+  ],
+  "LiReading_3_4": [
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "29",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "对 .",
+      "clean_text": "对",
+      "zh_char_len": "1"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "32",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "然后 它 眼睛 里面 就是 这 个 人 .",
+      "clean_text": "然后 它 眼睛 里面 就是 这 个 人",
+      "zh_char_len": "12"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "35",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "然后 你 的 眼睛 里面 有 我 .",
+      "clean_text": "然后 你 的 眼睛 里面 有 我",
+      "zh_char_len": "10"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "38",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "我 的 眼睛 里面 有 你 .",
+      "clean_text": "我 的 眼睛 里面 有 你",
+      "zh_char_len": "8"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "41",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "对 吗 ?",
+      "clean_text": "对 吗",
+      "zh_char_len": "2"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "47",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "然后 把 它 带 回家 了 .",
+      "clean_text": "然后 把 它 带 回家 了",
+      "zh_char_len": "8"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "62",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "然后 他 下班 了 .",
+      "clean_text": "然后 他 下班 了",
+      "zh_char_len": "6"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "71",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "洗澡 .",
+      "clean_text": "洗澡",
+      "zh_char_len": "2"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "77",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "擦 干 .",
+      "clean_text": "擦 干",
+      "zh_char_len": "2"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "80",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "给 它 一些 食物 .",
+      "clean_text": "给 它 一些 食物",
+      "zh_char_len": "6"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "83",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "它 好 开心 .",
+      "clean_text": "它 好 开心",
+      "zh_char_len": "4"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfi1.cha",
+      "line": "92",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "3;10.",
+      "raw_text": "然后 他 用 衣服 把 它 抱 出来 .",
+      "clean_text": "然后 他 用 衣服 把 它 抱 出来",
+      "zh_char_len": "11"
+    }
+  ],
+  "LiReading_5_6": [
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "16",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "他们 在 吃 饭 时候 有 一 个 小 狗 .",
+      "clean_text": "他们 在 吃 饭 时候 有 一 个 小 狗",
+      "zh_char_len": "12"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "28",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "妈妈 做 一 张 桌子 .",
+      "clean_text": "妈妈 做 一 张 桌子",
+      "zh_char_len": "7"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "34",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "然后 呢 小 狗 还有 小 狗 在 吃 饭 .",
+      "clean_text": "然后 呢 小 狗 还有 小 狗 在 吃 饭",
+      "zh_char_len": "12"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "40",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "三 个 小 狗 在 吃 汤 .",
+      "clean_text": "三 个 小 狗 在 吃 汤",
+      "zh_char_len": "7"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "41",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "还有 小 狗 咬 骨头 .",
+      "clean_text": "还有 小 狗 咬 骨头",
+      "zh_char_len": "7"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "45",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "然后 我们 需要 一 个 木头 .",
+      "clean_text": "然后 我们 需要 一 个 木头",
+      "zh_char_len": "10"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "48",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "我们 需要 木头 .",
+      "clean_text": "我们 需要 木头",
+      "zh_char_len": "6"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "54",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "再 再见 .",
+      "clean_text": "再 再见",
+      "zh_char_len": "3"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "66",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "一 二 三 四 五 六 七 八 .",
+      "clean_text": "一 二 三 四 五 六 七 八",
+      "zh_char_len": "8"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "72",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "嗯 然后 呢 它 回家 了 .",
+      "clean_text": "嗯 然后 呢 它 回家 了",
+      "zh_char_len": "8"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "75",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "嗯 他 要 找 老公公 去 .",
+      "clean_text": "嗯 他 要 找 老公公 去",
+      "zh_char_len": "8"
+    },
+    {
+      "corpus": "LiReading",
+      "file": "LiReading\\4\\r4yfl8.cha",
+      "line": "78",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;11.",
+      "raw_text": "叫 你 走 然后 呢 ?",
+      "clean_text": "叫 你 走 然后 呢",
+      "zh_char_len": "6"
+    }
+  ],
+  "ZhouNarratives_5_6": [
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "13",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "&~嗯 [^c] 毛毛虫 [^c] . [+ bok]",
+      "clean_text": "毛毛虫",
+      "zh_char_len": "3"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "21",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "这 个 xxx 是 花的 [^c] . [+ bok] \u001597420_97920\u0015",
+      "clean_text": "这 个 是 花的",
+      "zh_char_len": "5"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "30",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "在 一 个 地球 表面 上 [^c] . \u0015127990_130633\u0015",
+      "clean_text": "在 一 个 地球 表面 上",
+      "zh_char_len": "8"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "39",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "有 很 多的 东西 [^c] . \u0015132918_136443\u0015",
+      "clean_text": "有 很 多的 东西",
+      "zh_char_len": "6"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "46",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "外 星球 [^c] .",
+      "clean_text": "外 星球",
+      "zh_char_len": "3"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "50",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "太阳 快 落 山 时 [^c] . \u0015136163_139267\u0015",
+      "clean_text": "太阳 快 落 山 时",
+      "zh_char_len": "6"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "57",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "它 看见 苹果 [^c] 就 钻 进 苹果 里 [^c] .",
+      "clean_text": "它 看见 苹果 就 钻 进 苹果 里",
+      "zh_char_len": "11"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "63",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "从 苹果 里 出来 了 [^c] . \u0015145230_148373\u0015",
+      "clean_text": "从 苹果 里 出来 了",
+      "zh_char_len": "7"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "67",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "又 钻 进 了 梨子 [^c] . \u0015147913_151778\u0015",
+      "clean_text": "又 钻 进 了 梨子",
+      "zh_char_len": "6"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "74",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "从 梨子 出来 了 [^c] . \u0015152179_154101\u0015",
+      "clean_text": "从 梨子 出来 了",
+      "zh_char_len": "6"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "78",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "钻 进 葡萄 [^c] .",
+      "clean_text": "钻 进 葡萄",
+      "zh_char_len": "4"
+    },
+    {
+      "corpus": "ZhouNarratives",
+      "file": "ZhouNarratives\\Caterpillar\\5\\5yf1.cha",
+      "line": "83",
+      "speaker": "CHI",
+      "role": "Target_Child",
+      "age": "5;",
+      "raw_text": "蓝 水果 又 出来 了 [^c] . \u0015153661_154642\u0015",
+      "clean_text": "蓝 水果 又 出来 了",
+      "zh_char_len": "7"
+    }
+  ]
+}
