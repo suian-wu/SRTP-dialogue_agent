@@ -1,0 +1,49 @@
+ability_bands:
+  L0:
+    label: "无口语期"
+    mlu_range: [0, 1.0]
+    max_sentence_length: 3
+    question_type: "二选一"
+    expansion_ratio: 0.0
+  L1:
+    label: "单词句期"
+    mlu_range: [1.0, 2.0]
+    max_sentence_length: 5
+    question_type: "二选一"
+    expansion_ratio: 0.1
+  L2:
+    label: "双词句期"
+    mlu_range: [2.0, 3.0]
+    max_sentence_length: 5
+    question_type: "是什么"
+    expansion_ratio: 0.1
+  L3:
+    label: "简单句期"
+    mlu_range: [3.0, 6.0]
+    max_sentence_length: 8
+    question_type: "是什么"
+    expansion_ratio: 0.3
+  L4:
+    label: "复合句期"
+    mlu_range: [6.0, 99]
+    max_sentence_length: 12
+    question_type: "为什么"
+    expansion_ratio: 0.5
+
+strategies:
+  - name: "情绪安抚+降低难度"
+    priority: 1
+    trigger: { detected_emotion: "需要安抚" }
+  - name: "指向性提示+二选一追问"
+    priority: 2
+    trigger: { ability_band: ["L1", "L2"], detected_emotion: ["犹豫"] }
+  - name: "扩展复述+生活化追问"
+    priority: 3
+    trigger: { scene: "亲子共读", ability_band: ["L3"] }
+  - name: "叙事支架+因果追问"
+    priority: 4
+    trigger: { scene: "共同讲述", ability_band: ["L3", "L4"] }
+  - name: "兴趣跟随+温和扩展"
+    priority: 5
+    trigger: {}
+    # default fallback

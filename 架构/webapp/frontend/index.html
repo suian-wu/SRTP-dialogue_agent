@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>儿童语言成长日记</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body style="font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px;">
+  <h1>儿童语言成长日记</h1>
+  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px;">
+    <div style="background: #f0f7ff; padding: 16px; border-radius: 8px;">
+      <div style="font-size: 24px; font-weight: bold;">-</div>
+      <div style="color: #666;">本周对话次数</div>
+    </div>
+    <div style="background: #f0f7ff; padding: 16px; border-radius: 8px;">
+      <div style="font-size: 24px; font-weight: bold;">-</div>
+      <div style="color: #666;">平均MLU</div>
+    </div>
+    <div style="background: #f0f7ff; padding: 16px; border-radius: 8px;">
+      <div style="font-size: 24px; font-weight: bold;">-</div>
+      <div style="color: #666;">本周新词汇</div>
+    </div>
+  </div>
+  <div id="mlu_chart" style="width: 100%; height: 300px;"></div>
+  <script>
+    var chart = echarts.init(document.getElementById('mlu_chart'));
+    chart.setOption({
+      title: { text: 'MLU 变化趋势' },
+      xAxis: { data: [] },
+      yAxis: {},
+      series: [{ name: 'MLU', type: 'line', data: [] }]
+    });
+  </script>
+</body>
+</html>
