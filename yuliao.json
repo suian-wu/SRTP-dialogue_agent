@@ -1,0 +1,28 @@
+[
+    {
+    "AgeGroup": "4-5岁",
+    "Scene": "亲子共读",
+    "ChildUtterance": "小猫睡觉了",
+    "ASR_Text": "小猫睡觉了",
+    "MLU": 3,
+    "TTR": 0.83,
+    "InterestWords": ["小猫", "睡觉"],
+    "Emotion": "平静",
+    "Strategy": "扩展与生活化追问",
+    "ReplyExample": "对呀，小猫睡觉了。你觉得它在哪里睡觉呀？",
+    "RiskLevel": "Low"
+    },
+    {
+    "AgeGroup": "2-3岁",
+    "Scene": "日常对话",
+    "ChildUtterance": "这个...这个...",
+    "ASR_Text": "这个 这个",
+    "MLU": 1,
+    "TTR": 0.50,
+    "InterestWords": [],
+    "Emotion": "犹豫",
+    "Strategy": "降低问题难度 + 指向性提示",
+    "ReplyExample": "你是在说这个小熊吗？我们可以一起看看它。",
+    "RiskLevel": "Low"
+    }
+]

@@ -1,0 +1,17 @@
+{
+  "session_id": "daily_chat_001",
+  "age_group": "2-3岁",
+  "scene": "日常问答",
+  "child_turn_count": 3,
+  "avg_mlu": 2.33,
+  "ttr": 0.71,
+  "avg_latency_sec": 2.63,
+  "detected_emotion": "犹豫",
+  "interest_words": [
+    "小熊"
+  ],
+  "ability_band": "基础表达期",
+  "risk_flags": [
+    "应答时延偏高，建议使用二选一提示"
+  ]
+}

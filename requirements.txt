@@ -1,0 +1,15 @@
+jieba
+pandas
+fastapi
+uvicorn
+pydantic
+pyyaml
+openai-whisper
+pyaudio
+webrtcvad
+edge-tts
+Pillow
+scipy
+pingouin
+matplotlib
+seaborn

@@ -1,0 +1,17 @@
+{
+  "session_id": "story_reading_001",
+  "age_group": "4-5岁",
+  "scene": "亲子共读",
+  "child_turn_count": 3,
+  "avg_mlu": 5.33,
+  "ttr": 0.69,
+  "avg_latency_sec": 1.27,
+  "detected_emotion": "平稳",
+  "interest_words": [
+    "小兔子",
+    "树",
+    "被子"
+  ],
+  "ability_band": "扩展表达期",
+  "risk_flags": []
+}

@@ -1,0 +1,19 @@
+{
+  "session_id": "joint_story_001",
+  "age_group": "5-6岁",
+  "scene": "共同讲述",
+  "child_turn_count": 3,
+  "avg_mlu": 16.67,
+  "ttr": 0.58,
+  "avg_latency_sec": 1.23,
+  "detected_emotion": "需要安抚",
+  "interest_words": [
+    "妈妈",
+    "公园",
+    "狗"
+  ],
+  "ability_band": "叙事表达期",
+  "risk_flags": [
+    "检测到负向情绪，优先降低难度并给予安抚"
+  ]
+}
