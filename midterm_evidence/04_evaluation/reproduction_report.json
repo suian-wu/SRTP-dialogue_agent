@@ -1,0 +1,55 @@
+{
+  "run_at": "2026-12-08T17:39:43.729466+08:00",
+  "python": "3.13.5",
+  "childes": {
+    "files": 472,
+    "total_turns": 129433,
+    "child_turns": 42728
+  },
+  "corpus72": {
+    "samples": 72,
+    "age_groups": {
+      "2-3岁": 24,
+      "4-5岁": 24,
+      "5-6岁": 24
+    },
+    "scenes": {
+      "亲子共读": 19,
+      "共同讲述": 17,
+      "日常问答": 18,
+      "现实任务": 18
+    },
+    "sha256": "98b0b8e1944b0da620b28ce2005209b6bfa33359dfe22704c090e577f4fb68cb"
+  },
+  "candidate_predictions": {
+    "samples": 30,
+    "sha256": "362439bb4022dcb7c3e3354457353d82a05fc2537d1224d9a536642dd0f80b04",
+    "agreement": null,
+    "reason": "独立人工标签尚未提供"
+  },
+  "website_tests": {
+    "regression": "3/3",
+    "safety": "33/33"
+  },
+  "safety_matrix": "04_evaluation\\web_safety_results.csv",
+  "source_sha256": {
+    "repository/code/app.py": "92a791b9a12301decd5ba5a69eeda325287d3123824b56d61b26edd808336841",
+    "repository/code/srtp_agent/core/live.py": "a0cb9375d96e9ad7d477d251229380dd7e5b77bbc24265d1d805c7dfbf00bf92",
+    "repository/code/srtp_agent/core/features.py": "4b1f0d79f0bf237aa1095083314badb3d7e6861cfd0a1d8d2d7967d068e4c1c5",
+    "repository/code/srtp_agent/core/strategy.py": "e6a23f823c7169da4b2e414a2bb4701d52f9398909fe0313c53dd0b948b24380",
+    "repository/code/tests/run_safety_matrix.py": "7af88cbfe85d263c415e08c5afe5b2a5361a04818cbe353bb68f4749d0c42daa",
+    "midterm_evidence/03_system/source/架构/run_candidates.py": "5a20aa711efb57b3014ed7828bfe1f7fca5bb22aea77f3d079606c6d1109ec4b",
+    "midterm_evidence/02_corpus/prepare_corpus.py": "a4c1d0b7efae6e866bd2994b070f33b154fc8bfceab20ad88d45a85dcb49a62d"
+  },
+  "historical_same_set_metrics": {
+    "reported_strategy_agreement": "97.2%",
+    "reproduced": false,
+    "reason": "缺历史逐条预测及原始统计脚本"
+  },
+  "live_llm": {
+    "status": "llm",
+    "file": "05_demo\\live_llm_sample.json",
+    "recorded_at": "2026-12-08T17:38:27.884326+08:00",
+    "reused_previous_sample": true
+  }
+}

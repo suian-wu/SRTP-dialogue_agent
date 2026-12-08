@@ -1,0 +1,29 @@
+{
+  "run_at": "2026-12-08T17:39:41.140684+08:00",
+  "candidate_file": "blind_candidates.csv",
+  "candidate_sha256": "740238ee6939f7a9e9cf27dacd2884d149774554f9a071b8cdd840813dc367ec",
+  "frozen_rules_file": "frozen_rules.json",
+  "frozen_rules_sha256": "d3176fbcce1a74cd03a4f5e03e6e4b9288b4d7f0b125e3f3f1d05553f78aa3e9",
+  "sample_count": 30,
+  "state_counts": {
+    "降低难度": 6,
+    "正常互动": 21,
+    "优先安抚": 3
+  },
+  "ability_counts": {
+    "L1": 10,
+    "L3": 12,
+    "L4": 8
+  },
+  "strategy_counts": {
+    "指向性提示+二选一追问": 11,
+    "情绪安抚+降低难度": 3,
+    "兴趣跟随+温和扩展": 8,
+    "扩展复述+生活化追问": 4,
+    "叙事支架+因果追问": 4
+  },
+  "reference_labels_present": false,
+  "agreement": null,
+  "recall": null,
+  "confusion_matrix": null
+}

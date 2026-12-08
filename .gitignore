@@ -1,2 +1,7 @@
 
 ghp_*
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite*

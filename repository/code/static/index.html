@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee">
+  <title>小语伴 · 儿童语言互动</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="小语伴首页"><span class="brand-mark" aria-hidden="true">✳</span><span>小语伴</span></a>
+      <span class="top-note">面向 2–6 岁儿童的语言互动原型</span>
+      <button id="parent-toggle" class="text-button" type="button" aria-controls="parent-panel" aria-expanded="false">家长观察 <span aria-hidden="true">↗</span></button>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <p class="eyebrow">把每一句话，接得刚刚好</p>
+          <h1 id="intro-title">一起说说<br><em>今天的新发现。</em></h1>
+          <p class="intro-sub">选择孩子的年龄与互动场景，系统会根据这次的表达调整提问方式。试用时请使用虚构内容。</p>
+        </div>
+        <div class="intro-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-core"><span class="art-eye"></span><span class="art-eye"></span><span class="art-mouth"></span></div>
+          <div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✳</div>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="对话工作区">
+        <aside class="settings-card">
+          <div class="panel-heading"><span class="section-index">01</span><h2>开始一次互动</h2></div>
+          <div class="field-group">
+            <label for="age">年龄段</label>
+            <select id="age"><option value="2-3岁">2–3 岁</option><option value="4-5岁">4–5 岁</option><option value="5-6岁">5–6 岁</option></select>
+          </div>
+          <div class="field-group">
+            <label for="scene">互动场景</label>
+            <select id="scene"><option>亲子共读</option><option>共同讲述</option><option>日常问答</option><option>现实任务</option></select>
+          </div>
+          <div class="field-group">
+            <label for="latency">孩子回应前等待</label>
+            <select id="latency"><option value="0">没有记录</option><option value="1">约 1 秒</option><option value="3">约 3 秒</option><option value="5">约 5 秒</option></select>
+          </div>
+          <button id="new-session" class="outline-button" type="button">开始新会话 <span aria-hidden="true">↻</span></button>
+          <div class="settings-foot"><span class="foot-dot"></span> 当前为文本互动演示</div>
+        </aside>
+
+        <section class="chat-card" aria-label="儿童对话">
+          <div class="chat-header"><div><span class="chat-status-dot"></span><strong>小语伴在线</strong></div><span id="session-label">新会话</span></div>
+          <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions">
+            <div class="message assistant"><div class="avatar" aria-hidden="true">✳</div><div class="bubble">你好呀！今天想和我说说什么？</div></div>
+          </div>
+          <div class="composer-wrap">
+            <div id="status" class="feedback" role="status">准备好后，输入一句话开始。</div>
+            <form id="chat-form" class="composer">
+              <label class="sr-only" for="message-input">孩子说的话</label>
+              <textarea id="message-input" maxlength="200" rows="2" placeholder="例如：嗯……小猫，睡觉" required></textarea>
+              <button id="send-button" type="submit" aria-label="发送消息">发送 <span aria-hidden="true">↑</span></button>
+            </form>
+            <p class="composer-caption">请输入虚构示例，不填写姓名、电话、地址或学校。</p>
+          </div>
+        </section>
+      </section>
+
+      <section class="insight-strip" aria-label="本轮策略">
+        <div><span class="insight-label">本轮策略</span><strong id="strategy-value">等待第一次表达</strong></div>
+        <div><span class="insight-label">选择原因</span><span id="reason-value">互动后显示策略依据</span></div>
+        <div><span class="insight-label">互动状态</span><span id="state-value">尚无记录</span></div>
+      </section>
+
+      <section id="parent-panel" class="parent-panel" hidden aria-labelledby="parent-title">
+        <div class="parent-heading"><div><p class="eyebrow">给家长的过程反馈</p><h2 id="parent-title">本次互动观察</h2></div><p>根据匿名会话日志生成</p></div>
+        <div class="report-grid">
+          <div class="metric"><span>互动轮数</span><strong id="metric-turns">—</strong></div>
+          <div class="metric"><span>最近 MLU</span><strong id="metric-mlu">—</strong></div>
+          <div class="metric"><span>最近 TTR</span><strong id="metric-ttr">—</strong></div>
+        </div>
+        <div class="report-body"><div><h3>表达长度变化</h3><div id="trend" class="trend" aria-label="MLU 趋势"></div></div><div><h3>下一次可以试试</h3><p id="suggestion">完成一次对话后显示建议。</p><h3>策略使用</h3><ul id="strategy-list"><li>尚无记录</li></ul></div></div>
+        <p class="disclaimer">本页面提供互动过程信息，不用于语言发育诊断。儿童真实试用应先完成监护人同意及相应伦理流程。</p>
+      </section>
+    </main>
+    <footer>小语伴 · SRTP 研究原型 <span>亲子互动，从真实生活继续。</span></footer>
+  </div>
+</body>
+</html>

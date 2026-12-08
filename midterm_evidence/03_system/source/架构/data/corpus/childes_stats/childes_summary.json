@@ -1,0 +1,60 @@
+{
+  "LiReading": {
+    "files": 214,
+    "turns_total": 76779,
+    "child_turns": 22609,
+    "child_avg_zh_char_len": 5.17,
+    "child_median_zh_char_len": 4.0,
+    "child_len_p90": 11,
+    "age_examples": [
+      "3;02.",
+      "3;09.",
+      "3;10.",
+      "3;11.",
+      "4;00.",
+      "4;01.",
+      "4;02.",
+      "4;03.",
+      "4;09.",
+      "4;10.",
+      "4;11.",
+      "5;00."
+    ]
+  },
+  "Tong": {
+    "files": 22,
+    "turns_total": 33007,
+    "child_turns": 10129,
+    "child_avg_zh_char_len": 4.24,
+    "child_median_zh_char_len": 4,
+    "child_len_p90": 8,
+    "age_examples": [
+      "1;07.18",
+      "1;08.22",
+      "1;09.19",
+      "1;10.17",
+      "1;11.21",
+      "2;00.19",
+      "2;01.17",
+      "2;02.16",
+      "2;03.14",
+      "2;04.16",
+      "2;05.30",
+      "2;06.13"
+    ]
+  },
+  "ZhouNarratives": {
+    "files": 236,
+    "turns_total": 19647,
+    "child_turns": 9990,
+    "child_avg_zh_char_len": 7.85,
+    "child_median_zh_char_len": 7,
+    "child_len_p90": 14,
+    "age_examples": [
+      "3;",
+      "4;",
+      "5;",
+      "6;"
+    ]
+  }
+}

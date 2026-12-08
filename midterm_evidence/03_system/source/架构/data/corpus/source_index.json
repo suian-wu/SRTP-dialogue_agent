@@ -1,0 +1,91 @@
+{
+  "owner": "窦宇浩",
+  "period": "第1-2周：2026-05-12 至 2026-05-25",
+  "purpose": "记录儿童语料参考来源，供项目人工语料扩充和ASR容错设计使用。",
+  "public_corpus_sources": [
+    {
+      "name": "CHILDES Chinese corpora",
+      "url": "https://talkbank.org/childes/access/Chinese/",
+      "browser": "https://sla.talkbank.org/TBB/childes",
+      "format": "CHAT .cha",
+      "recommended_use": "参考真实儿童普通话表达、话轮长度、重复、停顿、成人支架方式。",
+      "do_not_do": "不要把原始儿童对话直接复制进公开项目语料；优先提取统计特征和改写模板。"
+    },
+    {
+      "name": "CHILDES CLAN tools",
+      "url": "https://talkbank.org/software/",
+      "format": "CLAN software",
+      "recommended_use": "打开、检索和分析 CHAT 语料，后续可用于自动统计儿童话轮和MLU。"
+    }
+  ],
+  "candidate_childes_datasets": [
+    {
+      "name": "ZhouNarratives",
+      "priority": "high",
+      "mapped_scene": "共同讲述",
+      "reason": "叙事任务与项目的共同讲述场景接近，可参考时间顺序、人物、因果表达。"
+    },
+    {
+      "name": "LiReading",
+      "priority": "high",
+      "mapped_scene": "亲子共读",
+      "reason": "阅读相关语料可参考共读中的成人提问和儿童回应。"
+    },
+    {
+      "name": "Tong",
+      "priority": "medium",
+      "mapped_scene": "日常问答",
+      "reason": "适合观察低龄儿童自然表达和成人日常支架。"
+    },
+    {
+      "name": "ChangPlay",
+      "priority": "medium",
+      "mapped_scene": "日常问答",
+      "reason": "游戏互动接近玩具和兴趣跟随场景。"
+    },
+    {
+      "name": "ZhouAssessment",
+      "priority": "medium",
+      "mapped_scene": "现实任务",
+      "reason": "评估任务结构清晰，可参考任务式互动和能力分层。"
+    },
+    {
+      "name": "BJCMC",
+      "priority": "medium",
+      "mapped_scene": "通用参考",
+      "reason": "可作为普通话儿童语言总体特征参考。"
+    }
+  ],
+  "local_paper_sources": [
+    {
+      "file": "feishu/论文/3.pdf",
+      "title": "Characterizing LLM-Empowered Personalized Story Reading and Interaction for Children",
+      "mapped_scene": "亲子共读",
+      "recommended_use": "参考LLM个性化故事阅读中的互动结构。"
+    },
+    {
+      "file": "feishu/论文/5.pdf",
+      "title": "StoryPal: Supporting Young Children's Dialogic Reading with Large Language Models",
+      "mapped_scene": "亲子共读",
+      "recommended_use": "参考对话式阅读、复述和生活化追问。"
+    },
+    {
+      "file": "feishu/论文/11.pdf",
+      "title": "Acoustic and Affective Dynamics in Children's Storytelling with AI and Human Partners",
+      "mapped_scene": "共同讲述",
+      "recommended_use": "参考讲故事时的情绪、声音和叙事参与度。"
+    },
+    {
+      "file": "feishu/论文/13.pdf",
+      "title": "Keeping the Conversation on Track: Using Large Language Models for Interest Based Topic Management in Child Robot Interactions",
+      "mapped_scene": "日常问答",
+      "recommended_use": "参考兴趣词跟随和话题维持策略。"
+    },
+    {
+      "file": "feishu/论文/18.pdf",
+      "title": "\"I Said Knight, Not Night!\": Children's Communication Breakdowns and Repairs with AI Versus Human Partners",
+      "mapped_scene": "ASR容错",
+      "recommended_use": "参考儿童与AI交流失败后的修复方式。"
+    }
+  ]
+}

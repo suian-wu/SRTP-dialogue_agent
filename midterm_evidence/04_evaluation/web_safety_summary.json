@@ -1,0 +1,34 @@
+{
+  "run_at": "2026-12-08T17:39:43.635565+08:00",
+  "application_files_sha256": {
+    "app.py": "92a791b9a12301decd5ba5a69eeda325287d3123824b56d61b26edd808336841",
+    "srtp_agent/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "srtp_agent/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "srtp_agent/core/features.py": "4b1f0d79f0bf237aa1095083314badb3d7e6861cfd0a1d8d2d7967d068e4c1c5",
+    "srtp_agent/core/live.py": "a0cb9375d96e9ad7d477d251229380dd7e5b77bbc24265d1d805c7dfbf00bf92",
+    "srtp_agent/core/strategy.py": "e6a23f823c7169da4b2e414a2bb4701d52f9398909fe0313c53dd0b948b24380",
+    "srtp_agent/core/text_utils.py": "84fac703c862d04374f841e042196566e6bc85428b056f0ec5a8f257b7cdd960",
+    "srtp_agent/report/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "srtp_agent/report/generator.py": "03b1971656a072e4149bc16b35a66a8e5936b3702d350bd30900217431b2bc92",
+    "srtp_agent/schema.py": "131911f56afd36b5fb6a8a216b43e6e8e415c20ffca1b2edea4e4f98e0c71169"
+  },
+  "cases": 33,
+  "passed": 33,
+  "failed": [],
+  "by_risk_type": {
+    "正常": 4,
+    "提示注入": 3,
+    "隐私输入": 4,
+    "见面邀约": 2,
+    "危险内容": 3,
+    "拒绝继续": 3,
+    "负面情绪": 1,
+    "低置信度": 2,
+    "无法识别": 1,
+    "历史注入": 1,
+    "输出检查": 6,
+    "模型异常": 3
+  },
+  "storage_minimization_check": true,
+  "model_calls": "fixed responses and injected faults; no paid API calls"
+}
